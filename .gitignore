@@ -79,3 +79,11 @@ playwright-report/
 
 # Expo export output
 orbit-mobile/dist/
+
+# Planning notes, business files and agent folders: not product code.
+# Backed up outside the repo; see the pull request that added this block.
+/docs/superpowers/
+/Orbit/
+.claude/
+.playwright-cli/
+*.log
